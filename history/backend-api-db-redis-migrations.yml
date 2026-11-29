@@ -1,7 +1,7 @@
 url: https://api.nomadcrew.uk/health/readiness
-status: down
-code: 503
-responseTime: 525
-lastUpdated: 2026-11-29T03:36:30.938Z
+status: up
+code: 200
+responseTime: 712
+lastUpdated: 2026-11-29T18:45:13.634Z
 startTime: 2026-08-20T17:38:08.193Z
 generator: Upptime <https://github.com/upptime/upptime>

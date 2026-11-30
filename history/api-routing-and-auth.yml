@@ -1,7 +1,7 @@
 url: https://api.nomadcrew.uk/v1/trips
-status: down
-code: 503
-responseTime: 669
-lastUpdated: 2026-11-30T04:03:59.221Z
+status: up
+code: 401
+responseTime: 704
+lastUpdated: 2026-11-30T22:54:25.936Z
 startTime: 2026-08-20T17:38:09.185Z
 generator: Upptime <https://github.com/upptime/upptime>

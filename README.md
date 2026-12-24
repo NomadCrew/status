@@ -1,6 +1,6 @@
 # [📈 Live Status](https://NomadCrew.github.io/status): <!--live status--> **🟩 All systems operational**
 
-This repository contains the open-source uptime monitor and status page for [Nomad Crew](https://nomadcrew.uk), powered by [Upptime](https://github.com/upptime/upptime).
+Uptime history for [NomadCrew](https://nomadcrew.uk), the group trip planner for iPhone and Android. Powered by [Upptime](https://github.com/upptime/upptime).
 
 [![Uptime CI](https://github.com/NomadCrew/status/workflows/Uptime%20CI/badge.svg)](https://github.com/NomadCrew/status/actions/workflows/uptime.yml)
 [![Response Time CI](https://github.com/NomadCrew/status/workflows/Response%20Time%20CI/badge.svg)](https://github.com/NomadCrew/status/actions/workflows/response-time.yml)

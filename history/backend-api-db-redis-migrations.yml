@@ -1,7 +1,7 @@
 url: https://api.nomadcrew.uk/health/readiness
 status: up
 code: 200
-responseTime: 633
-lastUpdated: 2026-12-25T02:56:50.840Z
+responseTime: 661
+lastUpdated: 2026-12-26T02:50:32.302Z
 startTime: 2026-08-20T17:38:08.193Z
 generator: Upptime <https://github.com/upptime/upptime>
